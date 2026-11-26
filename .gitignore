@@ -1,4 +1,5 @@
 /.crypto_env
-/protocol/notes/
+/notes/
 /protocol/crypto_concepts.md
 /protocol/quantum_concepts.md
+/protocol_simulation
